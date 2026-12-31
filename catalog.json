@@ -16,5 +16,14 @@
     "file": "wopas_paint.exe",
     "repo": "alankaraev2021-star/wopas-apps",
     "tag": "v1.01"
+  },
+  {
+    "name": "WOPAS Text",
+    "version": "1.0",
+    "description": "Фирменный текстовый процессор со всеми шрифтами, форматированием, поиском и темами.",
+    "category": "Офис",
+    "file": "wopas_text.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "tag": "v1.02"
   }
 ]
