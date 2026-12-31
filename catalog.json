@@ -2,7 +2,7 @@
   {
     "name": "WOPAS Calculator",
     "version": "1.0",
-    "description": "Универсальный инженерный калькулятор.",
+    "description": "Универсальный инженерный калькулятор с единым аккаунтом WOPAS ID.",
     "category": "Инструменты",
     "file": "wopas_calculator.exe",
     "repo": "alankaraev2021-star/wopas-apps",
@@ -25,5 +25,14 @@
     "file": "wopas_text.exe",
     "repo": "alankaraev2021-star/wopas-apps",
     "tag": "v1.02"
+  },
+  {
+    "name": "WOPAS Table",
+    "version": "1.0",
+    "description": "Фирменный табличный процессор с формулами (=SUM, =AVG), шрифтами, экспортом в Excel и темами.",
+    "category": "Офис",
+    "file": "wopas_table.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "tag": "v1.03"
   }
 ]
