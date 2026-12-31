@@ -1,0 +1,20 @@
+[
+  {
+    "name": "WOPAS Calculator",
+    "version": "1.0",
+    "description": "Универсальный инженерный калькулятор.",
+    "category": "Инструменты",
+    "file": "wopas_calculator.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "tag": "v1.0"
+  },
+  {
+    "name": "WOPAS Paint",
+    "version": "1.0",
+    "description": "Фирменный графический редактор с кистями, фигурами и темами.",
+    "category": "Графика",
+    "file": "wopas_paint.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "tag": "v1.01"
+  }
+]
