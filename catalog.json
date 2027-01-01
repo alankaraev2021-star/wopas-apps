@@ -36,13 +36,22 @@
     "tag": "v1.03"
   },
   {
-    "name": "WOPAS News",
-    "version": "2.0",
-    "description": "Официальный новостной центр и лента релизов WOPAS CORPORATION.",
-    "category": "Система",
-    "file": "WOPAS.News.exe",
+    "имя": "Новости WOPAS",
+    "версия": "2.1",
+    "описание": "Официальный новостной центр и лента релизов WOPAS CORPORATION.",
+    "категория": "Система",
+    "файл": "WOPAS.News.exe",
     "repo": "alankaraev2021-star/wopas-apps",
-    "tag": "v2.0-news"
+    "тег": "v2.0-news"
+  },
+  {
+    "имя": "Магазин WOPAS",
+    "версия": "2.0",
+    "описание": "Официальный магазин приложений и обновлений WOPAS CORPORATION.",
+    "категория": "Система",
+    "файл": "WOPAS.Store.2.0.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "тег": "v2.0-store"
   }
 ]
 
