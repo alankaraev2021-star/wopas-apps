@@ -34,5 +34,15 @@
     "file": "wopas_table.exe",
     "repo": "alankaraev2021-star/wopas-apps",
     "tag": "v1.03"
+  },
+  {
+    "name": "WOPAS News",
+    "version": "2.0",
+    "description": "Официальный новостной центр и лента релизов WOPAS CORPORATION.",
+    "category": "Система",
+    "file": "WOPAS.News.exe",
+    "repo": "alankaraev2021-star/wopas-apps",
+    "tag": "v2.0-news"
   }
 ]
+
