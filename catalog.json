@@ -1,6 +1,6 @@
 [
   {
-    "name": "WOPAS Calculator",
+    "name": "WOPAS Calculator 1.0",
     "version": "1.0",
     "description": "Универсальный инженерный калькулятор с единым аккаунтом WOPAS ID.",
     "category": "Инструменты",
@@ -18,7 +18,7 @@
     "тег": "v2.0-calc"
   },
   {
-    "name": "WOPAS Paint",
+    "name": "WOPAS Paint 1.0",
     "version": "1.0",
     "description": "Фирменный графический редактор с кистями, фигурами и темами.",
     "category": "Графика",
@@ -27,7 +27,7 @@
     "tag": "v1.01"
   },
   {
-    "name": "WOPAS Text",
+    "name": "WOPAS Text 1.0",
     "version": "1.0",
     "description": "Фирменный текстовый процессор со всеми шрифтами, форматированием, поиском и темами.",
     "category": "Офис",
@@ -36,7 +36,7 @@
     "tag": "v1.02"
   },
   {
-    "name": "WOPAS Table",
+    "name": "WOPAS Table 1.0",
     "version": "1.0",
     "description": "Фирменный табличный процессор с формулами (=SUM, =AVG), шрифтами, экспортом в Excel и темами.",
     "category": "Офис",
@@ -53,14 +53,5 @@
     "repo": "alankaraev2021-star/wopas-apps",
     "тег": "v2.0-news"
   },
-  {
-    "имя": "Магазин WOPAS",
-    "версия": "2.0",
-    "описание": "Официальный магазин приложений и обновлений WOPAS CORPORATION.",
-    "категория": "Система",
-    "файл": "WOPAS.Store.2.0.exe",
-    "repo": "alankaraev2021-star/wopas-apps",
-    "тег": "v2.0-store"
-  }
 ]
 
